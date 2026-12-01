@@ -185,7 +185,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-7%2C651%20hrs-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.29%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.91%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -202,21 +202,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                7040 commits        ██████████░░░░░░░░░░░░░░░   40.20 % 
-🌆 Daytime                7875 commits        ███████████░░░░░░░░░░░░░░   44.96 % 
-🌃 Evening                1703 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
-🌙 Night                  896 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
+🌞 Morning                6857 commits        ██████████░░░░░░░░░░░░░░░   39.96 % 
+🌆 Daytime                7711 commits        ███████████░░░░░░░░░░░░░░   44.94 % 
+🌃 Evening                1696 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+🌙 Night                  895 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   3477 commits        █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
-Tuesday                  3085 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
-Wednesday                2820 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
-Thursday                 2289 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-Friday                   4097 commits        ██████░░░░░░░░░░░░░░░░░░░   23.39 % 
-Saturday                 1005 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
-Sunday                   741 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+Monday                   3384 commits        █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
+Tuesday                  3016 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+Wednesday                2777 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Thursday                 2236 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Friday                   4000 commits        ██████░░░░░░░░░░░░░░░░░░░   23.31 % 
+Saturday                 1005 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.86 % 
+Sunday                   741 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
 ```
 
 
@@ -226,17 +226,17 @@ Sunday                   741 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     7 hrs 3 mins        ████████████░░░░░░░░░░░░░   46.78 % 
-Python                   5 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   35.51 % 
-Jupyter                  1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
-Docker                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-TOML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Python                   5 hrs 36 mins       ███████████░░░░░░░░░░░░░░   42.39 % 
+Java                     4 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   37.70 % 
+Jupyter                  1 hr 36 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
+Docker                   18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+TOML                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-IntelliJ IDEA            15 hrs 6 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            13 hrs 13 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    15 hrs 6 mins       █████████████████████████   100.00 % 
+Linux                    13 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -258,7 +258,7 @@ Tcl                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 07:33:01 UTC
+ Last Updated on 01/12/2026 15:29:59 UTC
 <!--END_SECTION:waka-->
 
 </details>
