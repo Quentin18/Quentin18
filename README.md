@@ -183,15 +183,15 @@
 ![Waka Readme](https://github.com/Quentin18/Quentin18/workflows/Waka%20Readme/badge.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C675%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C679%20hrs%2024%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-41%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.88%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 650.1 kB Used in GitHub's Storage 
+> 📦 650.5 kB Used in GitHub's Storage 
  > 
 > 🏆 564 Contributions in the Year 2026
  > 
@@ -267,17 +267,17 @@ Opus                     355 lines           ███████████�
 **I Mostly Code in Python** 
 
 ```text
-Python                   30 repos            █████████░░░░░░░░░░░░░░░░   35.71 % 
-C++                      13 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
-Jupyter Notebook         10 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
-Kotlin                   1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
-Tcl                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+Python                   31 repos            █████████░░░░░░░░░░░░░░░░   35.63 % 
+Jupyter Notebook         10 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+Java                     9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Kotlin                   1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 ```
 
 
 
 
- Last Updated on 12/12/2026 14:28:33 UTC
+ Last Updated on 13/12/2026 12:51:35 UTC
 <!--END_SECTION:waka-->
 
 </details>
