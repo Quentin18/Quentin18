@@ -187,13 +187,13 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2030%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.79%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.53%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 651.1 kB Used in GitHub's Storage 
  > 
-> 🏆 611 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -204,21 +204,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                7274 commits        ██████████░░░░░░░░░░░░░░░   40.78 % 
-🌆 Daytime                8191 commits        ███████████░░░░░░░░░░░░░░   45.92 % 
-🌃 Evening                1596 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-🌙 Night                  776 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+🌞 Morning                6869 commits        ██████████░░░░░░░░░░░░░░░   40.50 % 
+🌆 Daytime                7761 commits        ███████████░░░░░░░░░░░░░░   45.76 % 
+🌃 Evening                1556 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+🌙 Night                  776 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   3588 commits        █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
-Tuesday                  3244 commits        █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
-Wednesday                2929 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
-Thursday                 2341 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
-Friday                   4187 commits        ██████░░░░░░░░░░░░░░░░░░░   23.47 % 
-Saturday                 887 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-Sunday                   661 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Monday                   3345 commits        █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
+Tuesday                  3042 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
+Wednesday                2775 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+Thursday                 2268 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
+Friday                   3984 commits        ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
+Saturday                 887 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Sunday                   661 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
 ```
 
 
@@ -228,41 +228,19 @@ Sunday                   661 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Markdown                 1 hr 46 mins        ███████░░░░░░░░░░░░░░░░░░   28.89 % 
-TOML                     1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-Java                     57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
-Python                   47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-GitIgnore file           16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-IntelliJ IDEA            3 hrs 45 mins       ███████████████░░░░░░░░░░   61.34 % 
-Claude Code              2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   38.66 % 
+Claude Code              1 min               █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 hrs 7 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 19 mins (54.16%)
-
-✍️ 595 lines written by AI, 538 lines written by hand (52.52% AI-written)
-
-🔤 672,494 Input Tokens, 127,395 Output Tokens
-
-💵 $23.53 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 31 AI Prompts
-
-Opus                     658 lines           █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-⚖️ Balanced with AI — 52.52% of written lines came from AI
-📄 Detailed Prompter — average 589 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 47.67% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -278,7 +256,7 @@ Kotlin                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 05:54:08 UTC
+ Last Updated on 01/01/2027 06:13:45 UTC
 <!--END_SECTION:waka-->
 
 </details>
